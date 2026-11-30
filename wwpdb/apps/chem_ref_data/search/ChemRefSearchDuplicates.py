@@ -108,6 +108,7 @@ class ChemRefSearchDuplicates(MyConnectionBase):
             "RKP,0TN": "Metallo compound different arrangements",
             "OY8,OY5": "Diastereomer carboranes",
             "RFA,RFB": "Isomers",
+            "MH0,HEC": "Similar compounds"
         }
 
         key = "%s,%s" % (row["cid1"], row["cid2"])
